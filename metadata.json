@@ -1,0 +1,8 @@
+{
+  "name": "靈橋 - 義中專業翻譯",
+  "description": "由 Gemini 3 驅動的世界級義大利語-中文雙向翻譯器，支援即時文字、語音及視覺翻譯。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
